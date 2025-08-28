@@ -1,0 +1,37 @@
+Lenah Mbae
++254 798 988 854 | lenahmbae22@gmail.com
+LinkedIn: https://www.linkedin.com/in/lenah-mbae-942b50207 | GitHub: https://github.com/lenah-mbae
+Profile
+Detail-oriented and analytical professional transitioning from finance to software engineering through the Moringa School Bootcamp. Skilled in full-stack development using Python, Flask, JavaScript, and React. Demonstrated ability to build responsive and user-centric web applications, collaborate with cross-functional teams, and apply strong problem-solving skills. Eager to contribute to impactful digital solutions and committed to continuous learning in the tech industry.
+Technical Skills
+Languages: Python, JavaScript, HTML, CSS
+Frameworks & Libraries: Flask, React.js, Node.js
+Databases: PostgreSQL, SQLite
+Tools: Git, GitHub, Docker, Postman
+Practices: REST API design, CRUD operations, Agile methodologies, Debugging & Testing, Team Collaboration
+Projects
+WareTracker – A warehouse inventory tracking app that helps businesses monitor inventory movement.
+Tech Stack: React, Python, Flask, SQLite
+Live Demo: https://waretracker.netlify.app/
+T-Cell POS – A Pos system for small businesses
+Tech  Stack: React, Python, SQLAlchemy
+Live Demo: https://t-cell-point-of-sale.netlify.app/
+
+Dine-App – A meal-ordering platform connecting caterers and customers for convenient meal services.
+Tech Stack: React, Python, Flask, PostgreSQL
+GitHub Repo: https://github.com/JoyNjoroge/mealy-app
+Work Experience
+Software Engineer Student – Moringa School | Feb 2025 – Present
+- Built responsive web applications using Flask and React
+- Designed and implemented RESTful APIs
+- Connected frontend and backend logic to support dynamic user experiences
+- Practiced Agile methodologies and collaborated using Git and GitHub
+Education
+Software Engineering Certificate (Expected 2025) – Moringa School
+CPA Certification (2024) – Kenya College of Accountancy
+Bachelor of Commerce – Finance (2021) – Kenyatta University
+Strengths
+- Analytical thinking and problem-solving
+- Strong foundation in software engineering and finance
+- Proven ability to work independently and in teams
+- Adaptability and commitment to continuous learning
