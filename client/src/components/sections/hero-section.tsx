@@ -19,9 +19,23 @@ export default function HeroSection() {
           transition={{ duration: 0.6 }}
           className="mb-8"
         >
-          {/* Professional headshot placeholder */}
-          <div className="w-48 h-48 mx-auto rounded-full bg-muted flex items-center justify-center mb-8">
-            <User className="w-24 h-24 text-muted-foreground" />
+          {/* Professional headshot */}
+          <div className="w-48 h-48 mx-auto rounded-full overflow-hidden mb-8 border-4 border-primary/20 shadow-lg">
+            <img 
+              src="/headshot.jpg" 
+              alt="Lenah Mbae - Professional Headshot" 
+              className="w-full h-full object-cover"
+              onError={(e) => {
+                // Fallback to placeholder if image fails to load
+                const target = e.target as HTMLImageElement;
+                target.style.display = 'none';
+                target.parentElement!.innerHTML = `
+                  <div class="w-full h-full bg-muted flex items-center justify-center">
+                    <User class="w-24 h-24 text-muted-foreground" />
+                  </div>
+                `;
+              }}
+            />
           </div>
         </motion.div>
         

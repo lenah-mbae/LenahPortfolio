@@ -1,27 +1,27 @@
-import { type ContactMessage, type InsertContactMessage } from "@shared/schema";
-import { randomUUID } from "crypto";
+// import { type ContactMessage, type InsertContactMessage } from "@shared/schema";
+// import { randomUUID } from "crypto";
 
-export interface IStorage {
-  createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
-}
+// export interface IStorage {
+//   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
+// }
 
-export class MemStorage implements IStorage {
-  private contactMessages: Map<string, ContactMessage>;
+// export class MemStorage implements IStorage {
+//   private contactMessages: Map<string, ContactMessage>;
 
-  constructor() {
-    this.contactMessages = new Map();
-  }
+//   constructor() {
+//     this.contactMessages = new Map();
+//   }
 
-  async createContactMessage(insertMessage: InsertContactMessage): Promise<ContactMessage> {
-    const id = randomUUID();
-    const contactMessage: ContactMessage = { 
-      ...insertMessage, 
-      id,
-      createdAt: new Date()
-    };
-    this.contactMessages.set(id, contactMessage);
-    return contactMessage;
-  }
-}
+//   async createContactMessage(insertMessage: InsertContactMessage): Promise<ContactMessage> {
+//     const id = randomUUID();
+//     const contactMessage: ContactMessage = { 
+//       ...insertMessage, 
+//       id,
+//       createdAt: new Date()
+//     };
+//     this.contactMessages.set(id, contactMessage);
+//     return contactMessage;
+//   }
+// }
 
-export const storage = new MemStorage();
+// export const storage = new MemStorage();

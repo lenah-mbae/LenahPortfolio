@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -56,6 +57,7 @@ export default function Navbar() {
           </button>
         </div>
 
+
         {/* Mobile Navigation */}
         {isOpen && (
           <motion.div
@@ -78,6 +80,7 @@ export default function Navbar() {
           </motion.div>
         )}
       </div>
+      
     </nav>
   );
 }

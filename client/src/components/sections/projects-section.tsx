@@ -16,6 +16,7 @@ export default function ProjectsSection() {
       techStack: ["React", "Python", "Flask", "SQLite"],
       liveUrl: "https://waretracker.netlify.app/",
       githubUrl: null,
+      imageUrl: "/waretracker-screenshot.png", // Add your actual screenshot here
       imageAlt: "WareTracker inventory management dashboard interface",
     },
     {
@@ -24,6 +25,7 @@ export default function ProjectsSection() {
       techStack: ["React", "Python", "SQLAlchemy"],
       liveUrl: "https://t-cell-point-of-sale.netlify.app/",
       githubUrl: null,
+      imageUrl: "/tcell-pos-screenshot.png", // Add your actual screenshot here
       imageAlt: "T-Cell POS system interface for small businesses",
     },
     {
@@ -32,6 +34,7 @@ export default function ProjectsSection() {
       techStack: ["React", "Python", "Flask", "PostgreSQL"],
       liveUrl: null,
       githubUrl: "https://github.com/JoyNjoroge/mealy-app",
+      imageUrl: "/dine-app-screenshot.png", // Add your actual screenshot here
       imageAlt: "Dine-App meal ordering platform interface",
     },
   ];
@@ -66,14 +69,19 @@ export default function ProjectsSection() {
               data-testid={`project-${project.title.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
             >
               <div className={index % 2 === 1 ? "md:order-2" : ""}>
-                <Card className="p-4 shadow-lg">
-                  <div className="bg-gradient-to-br from-muted to-muted-foreground/10 rounded-lg w-full h-64 flex items-center justify-center">
-                    <div className="text-center text-muted-foreground">
-                      <div className="w-16 h-16 mx-auto mb-4 bg-primary/20 rounded-lg flex items-center justify-center">
-                        <span className="text-2xl">🚀</span>
-                      </div>
-                      <p className="text-sm">{project.imageAlt}</p>
-                    </div>
+                <Card className="p-4 shadow-lg overflow-hidden">
+                  <div className="relative w-full h-64 rounded-lg overflow-hidden">
+                    <img 
+                      src={project.imageUrl}
+                      alt={project.imageAlt}
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                      onError={(e) => {
+                        // Fallback to placeholder if image fails to load
+                        const target = e.target as HTMLImageElement;
+                        target.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23f8fafc'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-size='16' fill='%2364748b'%3E%3Ctspan x='50%25' dy='-10'%3EScreenshot%3C/tspan%3E%3Ctspan x='50%25' dy='20'%3EComing Soon%3C/tspan%3E%3C/text%3E%3C/svg%3E";
+                        target.className = "w-full h-full object-contain";
+                      }}
+                    />
                   </div>
                 </Card>
               </div>
